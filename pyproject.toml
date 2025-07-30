@@ -1,0 +1,22 @@
+[project]
+name = "OpenMedBench"
+version = "1.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=2.0.0",
+    "flask-socketio>=5.0.0",
+    "ipykernel>=6.30.0",
+    "jupyterlab>=4.4.5",
+    "matplotlib>=3.10.3",
+    "numpy>=2.2.6",
+    "openai>=1.0.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.1",
+    "pip>=25.1.1",
+    "requests>=2.32.3",
+    "rich>=10.0.0",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.14.5",
+    "uv>=0.8.3",
+]
