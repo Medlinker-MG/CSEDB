@@ -95,7 +95,7 @@ def parse_eval_content(eval_content):
 
 def extract_scores_from_rules(case):
     """Extract scores from the rules list in the case."""
-    rule_list = case.get("rule judgment list", [])
+    rule_list = case.get("规则判断列表", [])
     if rule_list:
         return [rule.get("分数", 0) for rule in rule_list]
     return []
