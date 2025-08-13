@@ -1,5 +1,5 @@
 [project]
-name = "OpenMedBench"
+name = "CSEDB"
 version = "1.0"
 readme = "README.md"
 requires-python = ">=3.10"
